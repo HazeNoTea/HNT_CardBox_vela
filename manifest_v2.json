@@ -3,7 +3,7 @@
     "id": "com.hazenotea.cardbox.watch",
     "restype": "quick_app",
     "name": "天空牌盒",
-    "description": "完全免费，由HazeNoTea制作的卡牌游戏盒子\n\n目前有斗地主、蜘蛛纸牌、UNO、骗子酒馆、三国杀五种玩法、多个难度可选\n\n多种玩法内置人机，通过打败人机获取金豆，赢得更高的段位\n\n斗地主、骗子酒馆、UNO已支持通过AstroLink进行远程蓝牙联机，蓝牙通信距离约8到9米（无遮挡），需要自行安装Canopus和AstroLink模块\n\n亲手测试米环10Pro与米环10连接，可正常联机游玩，但AstroLink和Canopus只发布了10Pro和11的版本，所以只支持米环10Pro和米环11进行联机",
+    "description": "完全免费，由HazeNoTea制作的卡牌游戏盒子\n\n目前有斗地主、蜘蛛纸牌、UNO、骗子酒馆、三国杀五种玩法、多个难度可选\n\n多种玩法内置人机，通过打败人机获取金豆，赢得更高的段位\n\n斗地主、骗子酒馆、UNO已支持通过AstroLink进行远程蓝牙联机，蓝牙通信距离约8到9米（无遮挡），需要自行安装Canopus和AstroLink模块\n\nAstroLink和Canopus已发布9Pro、10、10Pro、11的版本，支持的设备都可联机",
     "preview": [
       "media/大图.png",
       "media/宣传图_1.png",
